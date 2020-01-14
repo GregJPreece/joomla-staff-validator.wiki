@@ -1,6 +1,6 @@
-# Creating a Staff Validation Code
+# Creating an Identity Validation Code for Yourself
 
-By clicking the "New" button at the top of the validation code listing (under Components ->  Staff Validator), you can access the validation code creation form.
+By clicking the "New" button at the top of the list of your validation codes, you access the code creation form.
 
 ![Creating a Validation Code](https://raw.githubusercontent.com/wiki/GregJPreece/joomla-staff-validator/images/front-end-create.png)
 
